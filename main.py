@@ -9,14 +9,14 @@ that makes it taste expensive.
 import os
 
 # Three ordinary ingredients anyone can buy: cremini mushrooms,
-# butter and thyme. The elevating trick is a dry, untouched sear in
-# a hot pan, so the mushrooms brown deeply instead of steaming in
-# their own liquid, followed by basting in foaming butter. The
-# result reads as steakhouse cooking without any steak.
+# butter and thyme. The elevating trick is a dry, untouched sear,
+# cut-side down, so the mushrooms brown deeply instead of steaming
+# in their own liquid; only then does butter enter, foaming with
+# the thyme for basting. Two explicit butter stages, no steak.
 ENTRY_LINE = (
-    "Cremini mushrooms, butter, thyme: sear halved, dry and "
-    "untouched, in a hot pan till deeply browned, then baste in "
-    "foaming butter — steakhouse savor, no steak."
+    "Cremini mushrooms, butter, thyme: sear halved cut-side down, "
+    "dry, untouched, till deeply browned, baste in foaming thyme "
+    "butter — steakhouse savor, no steak."
 )
 
 OUTPUT_DIR = "/output"

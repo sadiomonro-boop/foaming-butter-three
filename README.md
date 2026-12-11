@@ -8,14 +8,16 @@ A one-line, three-ingredient home recipe that tastes expensive, entered in
 make.fun's "The 3-Ingredient Home Recipe That Tastes Expensive" bounty:
 cremini mushrooms, butter and thyme, elevated by a dry, untouched sear in a
 hot pan and a foaming-butter baste, so a cheap pan of mushrooms eats like
-steakhouse cooking. The program writes the single 158-character line to
+steakhouse cooking. The program writes the single 157-character line to
 `/output/entry.txt`.
 
 ## Why it works
 
-Mushrooms steamed in their own liquid taste plain; mushrooms seared dry and
-untouched in a hot pan brown deeply and turn savory, and a final baste in
-foaming thyme butter gives them the gloss and depth of steakhouse cooking.
+Mushrooms steamed in their own liquid taste plain; mushrooms seared halved,
+cut-side down, dry and untouched brown deeply and turn savory, and only then
+does butter enter — foaming with thyme for basting, giving them the gloss
+and depth of steakhouse cooking. The two butter stages are the whole point:
+no butter during the sear, all of it in the baste.
 That single technique, not an expensive ingredient, is the whole trick.
 
 ## Run it
